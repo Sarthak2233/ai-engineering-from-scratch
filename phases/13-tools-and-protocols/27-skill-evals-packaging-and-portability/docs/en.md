@@ -3,7 +3,7 @@
 > A skill is finished when its package survives linting, routes on the right requests, improves a measured task, stays inside policy, and degrades honestly on another host.
 
 **Type:** Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13 · 22, 24, 25, and 26
 **Time:** ~150 minutes
 

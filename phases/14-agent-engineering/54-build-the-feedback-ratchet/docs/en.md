@@ -3,7 +3,7 @@
 > Shipping closes one build loop and opens the learning loop. Evidence must change the system or it becomes telemetry nobody owns.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 lessons 46 and 53
 **Time:** ~75 minutes
 

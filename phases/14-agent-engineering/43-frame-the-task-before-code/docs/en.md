@@ -3,7 +3,7 @@
 > A coding agent can implement a clear task quickly. It can also implement an unclear task quickly. The speed is the same. The cost is not.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 lessons 31 and 36
 **Time:** ~60 minutes
 

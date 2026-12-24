@@ -3,7 +3,7 @@
 > Tools perform operations. Resources expose addressable content. Prompts package user-selected message templates. A good MCP server keeps those contracts separate and predictable.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13, Lesson 07 (Building an MCP Server), Phase 13, Lesson 09 (MCP Transports)
 **Time:** ~60 minutes
 

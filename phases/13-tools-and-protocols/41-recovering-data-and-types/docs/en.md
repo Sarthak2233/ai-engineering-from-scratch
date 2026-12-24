@@ -3,7 +3,7 @@
 > A decompiler prints `a->balance` when it has a type table and `*(int *)(param_1 + 4)` when it does not. This lesson builds the table from the accesses, reads the real one from DWARF 5, and shows where the two agree.
 
 **Type:** Build
-**Languages:** Python, TypeScript, C, C++, x86-64 assembly
+**Languages:** Python
 **Prerequisites:** Phase 13 · 33 (disassembly and control flow), Phase 13 · 34 (lifting to pseudocode)
 **Time:** ~140 minutes
 

@@ -3,7 +3,7 @@
 > An optimizing compiler replaces source constructs with cheaper instruction shapes. Each shape has a derivation, and this lesson builds the recognizer that runs the derivation backwards and checks it against the source.
 
 **Type:** Build
-**Languages:** Python, TypeScript, C, x86-64 assembly, AArch64 assembly
+**Languages:** Python
 **Prerequisites:** Phase 13 · 33 (disassembly and control flow), Phase 13 · 34 (lifting to pseudocode), Phase 13 · 38 (calling conventions)
 **Time:** ~150 minutes
 

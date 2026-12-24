@@ -3,7 +3,7 @@
 > The canonical NLP task. Most of what you need to know about classical text classification shows up here.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 5 · 02 (BoW + TF-IDF), Phase 2 · 14 (Naive Bayes)
 **Time:** ~75 minutes
 

@@ -3,7 +3,7 @@
 > A language model evaluation harness is the code that runs a model against a fixed set of tasks and reports comparable scores: the task definition, the metric, the runner, and the leaderboard in one short, swappable shape. In this lesson you build a small LM evaluation harness from scratch, the same shape as EleutherAI's lm-evaluation-harness. A model that does well on a task you cannot define is a model that does well by accident.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 19 lessons 42 to 45
 **Time:** ~90 minutes
 

@@ -3,7 +3,7 @@
 > A roadmap hides uncertainty inside features. An assumption map exposes what must be true before those features deserve to exist.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 lesson 48
 **Time:** ~65 minutes
 

@@ -3,7 +3,7 @@
 > A skill can suggest an action. Only the host can authorize it, only an isolation boundary can contain it, and only verification can tell you whether it worked.
 
 **Type:** Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13 · 25 (Skill Invocation and Routing), Phase 13 · 15 (MCP Security I)
 **Time:** ~120 minutes
 

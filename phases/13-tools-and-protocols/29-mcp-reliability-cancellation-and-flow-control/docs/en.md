@@ -3,7 +3,7 @@
 > A request ID correlates a message. It does not make a side effect safe, stop a worker, or protect a stream from a slow consumer.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13, Lessons 09 and 13
 **Time:** ~120 minutes
 

@@ -3,7 +3,7 @@
 > A disassembly shows which registers a function reads. Only the ABI says what those registers mean, and the ABI is chosen by the object header, so this lesson reads the header first and then checks every register against the rule that put it there.
 
 **Type:** Build
-**Languages:** Python, TypeScript, C, x86-64 and AArch64 assembly
+**Languages:** Python
 **Prerequisites:** Phase 13 · 32 (ELF from scratch), Phase 13 · 33 (disassembly and control flow)
 **Time:** ~140 minutes
 

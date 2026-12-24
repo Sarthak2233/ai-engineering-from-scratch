@@ -3,7 +3,7 @@
 > Stateless does not mean trustless. It means every request exposes the evidence a server and gateway need to validate the call independently.
 
 **Type:** Learn
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13 · 07 (MCP server), Phase 13 · 08 (MCP client)
 **Time:** ~60 minutes
 

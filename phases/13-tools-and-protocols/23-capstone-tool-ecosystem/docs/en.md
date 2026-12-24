@@ -3,7 +3,7 @@
 > A production agent system is a set of boundaries, not a pile of features. This capstone separates a readable in-process simulation from the protocol clients, authorization server, sandbox, and telemetry exporter a real deployment still needs.
 
 **Type:** Build
-**Languages:** Python (stdlib, in-process simulation), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13 · 01 through 22, using MCP revision `2026-07-28`
 **Time:** ~120 minutes
 

@@ -3,7 +3,7 @@
 > A linked program calls functions it does not contain. This lesson reads the tables the link editor wrote for those calls in three formats, follows one call to the slot the loader fills, and finds the functions of a build after its names are gone.
 
 **Type:** Build
-**Languages:** Python, TypeScript, C, x86-64 and arm64 assembly
+**Languages:** Python
 **Prerequisites:** Phase 13 · 32 (ELF from scratch), 33 (disassembly and control flow), 38 (calling conventions)
 **Time:** ~160 minutes
 

@@ -3,7 +3,7 @@
 > Your agent updates the README and edits a source file you told it to leave alone. The detector prints `[clean]`. Which check did it miss?
 
 **Type:** Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 · 05 (Self-Refine and CRITIC), Phase 14 · 24 (Observability)
 **Time:** ~60 minutes
 

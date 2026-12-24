@@ -3,7 +3,7 @@
 > A gateway should make every route explicit. The 2026-07-28 protocol gives it method, name, version, capability, identity, cache, and trace boundaries without a transport session.
 
 **Type:** Learn
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13 · 15 (security), Phase 13 · 16 (authorization)
 **Time:** ~75 minutes
 

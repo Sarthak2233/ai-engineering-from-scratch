@@ -3,7 +3,7 @@
 > Most code in this course uses the same small set of Python idioms. Learn that set here, before the math and model lessons depend on it.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Dev Environment, Python Environments
 **Time:** ~120 minutes
 

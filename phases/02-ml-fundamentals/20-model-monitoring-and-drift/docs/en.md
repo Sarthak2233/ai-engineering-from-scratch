@@ -3,7 +3,7 @@
 > A deployed model fails without an error message. It keeps returning scores while the world moves away from its training data, and only monitoring shows the gap.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 2, Lessons 09 (Model Evaluation), 16 (Anomaly Detection), and 19 (ML System Design)
 **Time:** ~110 minutes
 

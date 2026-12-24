@@ -3,7 +3,7 @@
 > Passing your tests proves agreement on your tests, so equality needs a grid that reaches every edge and bytes that match after relocation masking.
 
 **Type:** Build
-**Languages:** Python, C, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13 · 34 (lifting to pseudocode), Phase 13 · 35 (evidence, confidence, and unknowns)
 **Time:** ~110 minutes
 

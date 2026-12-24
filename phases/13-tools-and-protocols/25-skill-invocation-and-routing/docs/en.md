@@ -3,7 +3,7 @@
 > Invocation is an authority decision followed by a relevance decision. A good description helps the model choose; a good policy decides whether that choice is allowed.
 
 **Type:** Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13 · 24 (Skill Discovery and Progressive Disclosure)
 **Time:** ~105 minutes
 

@@ -3,7 +3,7 @@
 > A compiled program is a set of tables that point at each other. A reader you wrote gives output you can check byte by byte.
 
 **Type:** Build
-**Languages:** Python (stdlib), TypeScript, C (fixture only)
+**Languages:** Python
 **Prerequisites:** Phase 0 · 01 (Dev Environment) with clang installed, Python 3.10 or later, hexadecimal arithmetic
 **Time:** ~120 minutes
 

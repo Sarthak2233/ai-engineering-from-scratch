@@ -3,7 +3,7 @@
 > A model is one part of a system. The design decides what the model predicts, who acts on it, what it costs, and what happens when it fails.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 2, Lessons 09 (Model Evaluation) and 13 (ML Pipelines)
 **Time:** ~110 minutes
 

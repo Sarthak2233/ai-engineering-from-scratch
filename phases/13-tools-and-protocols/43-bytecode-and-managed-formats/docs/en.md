@@ -3,7 +3,7 @@
 > A bytecode file is a program plus the compiler's notes about it, and this lesson builds the readers that show which notes each container keeps.
 
 **Type:** Build
-**Languages:** Python, TypeScript, Java, C#, WebAssembly text
+**Languages:** Python
 **Prerequisites:** Phase 13 · 32 (ELF from scratch), 33 (disassembly and control flow)
 **Time:** ~150 minutes
 

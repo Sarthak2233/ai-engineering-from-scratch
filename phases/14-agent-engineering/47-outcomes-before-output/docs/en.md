@@ -3,7 +3,7 @@
 > Fast implementation increases the penalty for choosing the wrong problem. Shape the outcome first so speed points in the right direction.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** None
 **Time:** ~60 minutes
 

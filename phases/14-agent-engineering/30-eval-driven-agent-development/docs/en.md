@@ -3,7 +3,7 @@
 > Two versions pass three of four tests. One forgets a ticket number. The other sends a message the user asked to keep as a draft. Which would you release?
 
 **Type:** Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 · 24 (Agent Observability), Phase 14 · 26 (Failure Modes)
 **Time:** ~60 minutes
 

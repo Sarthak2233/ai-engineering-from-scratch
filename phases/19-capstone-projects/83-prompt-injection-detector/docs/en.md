@@ -3,7 +3,7 @@
 > A detector is a function from prompt to confidence and category. Anything else is a vibe.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 18 safety lessons, Phase 19 Track A lessons 25-29
 **Time:** ~90 min
 

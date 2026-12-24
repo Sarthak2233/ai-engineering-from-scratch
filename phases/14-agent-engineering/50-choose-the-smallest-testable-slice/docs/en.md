@@ -3,7 +3,7 @@
 > Small is useful only when it proves something important. A tiny build that cannot change the next decision is merely incomplete.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 lesson 49
 **Time:** ~65 minutes
 

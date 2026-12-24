@@ -3,7 +3,7 @@
 > These are different learning environments, not levels of polish. Choose the stage that answers the current unknown with the least unnecessary consequence.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 lessons 50 to 52
 **Time:** ~70 minutes
 

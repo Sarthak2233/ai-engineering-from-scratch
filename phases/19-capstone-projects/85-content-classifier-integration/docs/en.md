@@ -3,7 +3,7 @@
 > Classifiers on the output side answer a different question than rules on the input side. Both need a policy router.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 18 safety lessons, Phase 19 Track A lessons 25-29
 **Time:** ~90 min
 

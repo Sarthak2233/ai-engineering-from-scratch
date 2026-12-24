@@ -3,7 +3,7 @@
 > A model's reconstruction is a claim with a report attached, and this lesson builds the harness that scores both against bytes, runs, and DWARF you own.
 
 **Type:** Build
-**Languages:** Python, C, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13 · 35 (evidence, confidence, and unknowns), Phase 13 · 36 (rebuild and prove equal)
 **Time:** ~140 minutes
 

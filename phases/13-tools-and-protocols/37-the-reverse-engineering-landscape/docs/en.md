@@ -3,7 +3,7 @@
 > Five tools read the same object and give four addresses, three block counts, and two answers for one switch, and this lesson builds the harness that shows which is which.
 
 **Type:** Build
-**Languages:** Python, TypeScript, C, x86-64 assembly, Java (one Ghidra script)
+**Languages:** Python
 **Prerequisites:** Phase 13 · 32 (ELF from scratch), Phase 13 · 33 (disassembly and control flow), Phase 13 · 34 (lifting to pseudocode)
 **Time:** ~150 minutes
 

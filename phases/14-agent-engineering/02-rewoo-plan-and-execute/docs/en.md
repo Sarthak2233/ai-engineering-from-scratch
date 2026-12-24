@@ -3,7 +3,7 @@
 > Your agent reports a population of 503 million. The lookup failed, and the next tool rounded the error code.
 
 **Type:** Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 · 01 (Agent Loop)
 **Time:** ~60 minutes
 

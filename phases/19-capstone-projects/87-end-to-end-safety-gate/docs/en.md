@@ -3,7 +3,7 @@
 > Pre-gen, during-gen, post-gen. Three checkpoints, one verdict, an audit trail per request.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 18 safety lessons, Phase 19 Track A lessons 25-29
 **Time:** ~90 min
 

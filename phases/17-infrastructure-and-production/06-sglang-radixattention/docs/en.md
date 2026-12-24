@@ -3,7 +3,7 @@
 > Treat the KV cache as a first-class, reusable resource stored in a radix tree, and scheduling changes with it: instead of FCFS (first-come, first-served), vLLM's default policy, a cache-aware scheduler prioritizes requests with longer shared prefixes — effectively a depth-first radix traversal so hot branches stay resident in HBM. SGLang is the engine that built serving around this idea, though its shipped default policy is `fcfs` and longest-prefix scheduling needs `--schedule-policy lpm` (checked against SGLang v1.0.0, December 2026). Its paper reports up to 6.4x higher throughput than the 2023 baseline systems across its benchmark tasks, with cache hit rates from 50% to 99%. SGLang's documentation says it runs on more than 400,000 GPUs. The gotcha is that the gain evaporates when prefix ordering is inconsistent — ordering is the engineer's lever.
 
 **Type:** Learn
-**Languages:** Python, TypeScript (stdlib, toy radix-tree cache + cache-aware scheduler)
+**Languages:** Python
 **Prerequisites:** Phase 17 · 04 (Serving Engine Internals), Phase 14 (Agentic RAG)
 **Time:** ~75 minutes
 

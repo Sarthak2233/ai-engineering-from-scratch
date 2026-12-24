@@ -3,7 +3,7 @@
 > A mel spectrogram is a picture of sound: time on one axis, frequency on the other, with the frequency bins spaced on the mel scale to match how people hear pitch. Log-mel spectrograms are the most common fixed frontend for speech and audio models, though some models learn from the raw waveform instead, so the frontend has to match the model you feed. In this lesson you build the STFT, the mel filterbank, log-mel features, and MFCCs from scratch.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 6 · 01 (Audio Fundamentals)
 **Time:** ~45 minutes
 

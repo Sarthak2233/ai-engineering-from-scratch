@@ -3,7 +3,7 @@
 > Production MCP is not one server process. It is a chain of contracts: publishable metadata, live discovery, a stateless request envelope, authorization, policy, audit, and deployment evidence.
 
 **Type:** Capstone
-**Languages:** Python and TypeScript reference models; any production language
+**Languages:** Python
 **Prerequisites:** Phase 11, Phase 13, Phase 14, Phase 17, and Phase 18
 **Required MCP deep dives:** [Lesson 28: Tool Contracts](../../../13-tools-and-protocols/28-mcp-tool-contracts-and-content/docs/en.md), [Lesson 29: Reliability](../../../13-tools-and-protocols/29-mcp-reliability-cancellation-and-flow-control/docs/en.md), [Lesson 30: Registry Supply Chain](../../../13-tools-and-protocols/30-mcp-registry-supply-chain-and-drift/docs/en.md), and [Lesson 31: Conformance Operations](../../../13-tools-and-protocols/31-mcp-conformance-versioning-and-operations/docs/en.md)
 **Protocol target:** MCP `2026-07-28`

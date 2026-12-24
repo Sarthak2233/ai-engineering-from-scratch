@@ -3,7 +3,7 @@
 > A disassembly listing is a claim about which bytes are instructions, and this lesson builds the decoder and graph that check the claim.
 
 **Type:** Build
-**Languages:** Python, TypeScript, C, x86-64 assembly
+**Languages:** Python
 **Prerequisites:** Phase 13 · 32 (ELF from scratch)
 **Time:** ~150 minutes
 

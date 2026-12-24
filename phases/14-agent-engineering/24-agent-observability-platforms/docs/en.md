@@ -3,7 +3,7 @@
 > Your mail agent sent two messages. The user approved one. All six spans report success.
 
 **Type:** Learn
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 · 23 (OTel GenAI)
 **Time:** ~45 minutes
 

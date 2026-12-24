@@ -3,7 +3,7 @@
 > If a word is surprising, the model is bad. Perplexity makes surprise a number. Smoothing keeps it finite.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 5 · 01 (Text Processing), Phase 2 · 14 (Naive Bayes)
 **Time:** ~45 minutes
 

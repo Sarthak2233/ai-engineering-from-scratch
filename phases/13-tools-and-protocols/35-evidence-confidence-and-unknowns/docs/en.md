@@ -3,7 +3,7 @@
 > A finding about a compiled program is a record with a hash, a confidence, an authority, and a list of what it cannot show.
 
 **Type:** Build
-**Languages:** Python, C, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13 · 32 (ELF from scratch), Phase 13 · 33 (disassembly and control flow), Phase 13 · 34 (lifting to pseudocode)
 **Time:** ~105 minutes
 

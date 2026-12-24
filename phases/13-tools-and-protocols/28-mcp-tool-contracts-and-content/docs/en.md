@@ -3,7 +3,7 @@
 > A tool is safe to automate only when discovery, arguments, results, pagination, and transport metadata agree on one contract.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13, Lessons 07, 09, and 10
 **Time:** ~120 minutes
 

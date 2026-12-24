@@ -3,7 +3,7 @@
 > A modern MCP server does not remember a handshake. It validates the metadata on every request, runs one handler, and returns one typed result.
 
 **Type:** Build
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 13, Lesson 06
 **Time:** ~85 minutes
 

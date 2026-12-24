@@ -3,7 +3,7 @@
 > Requirements are not waiting in a meeting to be collected. They are scattered across actions, workarounds, records, and disagreements.
 
 **Type:** Learn + Build
-**Languages:** Python (stdlib), TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 lesson 47
 **Time:** ~70 minutes
 

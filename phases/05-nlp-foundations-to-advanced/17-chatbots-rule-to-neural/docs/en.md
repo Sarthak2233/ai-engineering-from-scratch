@@ -3,7 +3,7 @@
 > ELIZA replied with pattern matches. DialogFlow mapped intents. GPT answered from weights. Claude runs tools and verifies. Each era solved the previous one's worst failure.
 
 **Type:** Learn
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 5 · 13 (Question Answering), Phase 5 · 14 (Information Retrieval)
 **Time:** ~75 minutes
 

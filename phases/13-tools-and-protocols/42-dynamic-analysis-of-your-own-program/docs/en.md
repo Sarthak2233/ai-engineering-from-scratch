@@ -3,7 +3,7 @@
 > A breakpoint hit is an observation about one run of one build. This lesson builds the harness that turns those observations into confirmed, refuted, and not-observed verdicts on the claims the static lessons made.
 
 **Type:** Build
-**Languages:** Python, TypeScript, C, arm64 assembly, lldb command language
+**Languages:** Python
 **Prerequisites:** Phase 13 · 33 (disassembly and control flow), Phase 13 · 35 (evidence, confidence, and unknowns)
 **Time:** ~130 minutes
 
