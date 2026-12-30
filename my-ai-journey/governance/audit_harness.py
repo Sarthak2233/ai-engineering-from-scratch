@@ -3,15 +3,15 @@
 Stdlib-only validator for the Personal AI Learning Governance System Harness.
 
 Checks:
-1. Every referenced repo path in governance/*.md exists on disk.
+1. Every referenced repo path in my-ai-journey/governance/*.md exists on disk.
 2. Every lesson directory under phases/ (542/542) is mapped in
-   governance/CURRICULUM_ARCHITECTURE.md (zero orphans).
+   my-ai-journey/governance/CURRICULUM_ARCHITECTURE.md (zero orphans).
 3. Zero .ts, .jl, or .rs files exist under phases/ (python-only invariant).
-4. governance/RESOURCES.md carries a 'Last verified:' stamp and metadata columns.
-5. governance/DIAGNOSTIC_BASELINE.md contains no leaked answer keys.
+4. my-ai-journey/governance/RESOURCES.md carries a 'Last verified:' stamp and metadata columns.
+5. my-ai-journey/governance/DIAGNOSTIC_BASELINE.md contains no leaked answer keys.
 6. LEARNING.md preserves all headings required by .agents/skills/learn.
 7. .agents/rules/learning-governance.md exists.
-8. governance/PROGRESS_LEDGER.md includes the API Credit & Spend Tracker.
+8. my-ai-journey/governance/PROGRESS_LEDGER.md includes the API Credit & Spend Tracker.
 9. Prints a live environment & disk snapshot.
 """
 
@@ -26,8 +26,11 @@ import subprocess
 import sys
 import xml.etree.ElementTree as ET
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GOV_DIR = os.path.join(ROOT, "governance")
+JOURNEY_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(JOURNEY_DIR)
+GOV_DIR = os.path.join(JOURNEY_DIR, "governance")
+NB_DIR = os.path.join(JOURNEY_DIR, "notebooks")
+PLANS_DIR = os.path.join(JOURNEY_DIR, "plans")
 
 PATH_PREFIXES = (
     "phases/",
@@ -76,7 +79,7 @@ def check_lesson_coverage(errors: list[str]) -> tuple[int, int]:
 
     arch_path = os.path.join(GOV_DIR, "CURRICULUM_ARCHITECTURE.md")
     if not os.path.exists(arch_path):
-        errors.append("Missing governance/CURRICULUM_ARCHITECTURE.md")
+        errors.append("Missing my-ai-journey/governance/CURRICULUM_ARCHITECTURE.md")
         return 0, len(all_lessons)
 
     with open(arch_path, encoding="utf-8") as fh:
@@ -105,7 +108,7 @@ def check_python_only(errors: list[str]) -> int:
 def check_resources(errors: list[str]) -> None:
     res_path = os.path.join(GOV_DIR, "RESOURCES.md")
     if not os.path.exists(res_path):
-        errors.append("Missing governance/RESOURCES.md")
+        errors.append("Missing my-ai-journey/governance/RESOURCES.md")
         return
     with open(res_path, encoding="utf-8") as fh:
         text = fh.read()
@@ -121,7 +124,7 @@ def check_resources(errors: list[str]) -> None:
 def check_diagnostic(errors: list[str]) -> None:
     diag_path = os.path.join(GOV_DIR, "DIAGNOSTIC_BASELINE.md")
     if not os.path.exists(diag_path):
-        errors.append("Missing governance/DIAGNOSTIC_BASELINE.md")
+        errors.append("Missing my-ai-journey/governance/DIAGNOSTIC_BASELINE.md")
         return
     with open(diag_path, encoding="utf-8") as fh:
         text = fh.read()
@@ -147,7 +150,7 @@ def check_learning_and_rule(errors: list[str]) -> None:
 
     ledger_path = os.path.join(GOV_DIR, "PROGRESS_LEDGER.md")
     if not os.path.exists(ledger_path):
-        errors.append("Missing governance/PROGRESS_LEDGER.md")
+        errors.append("Missing my-ai-journey/governance/PROGRESS_LEDGER.md")
     else:
         with open(ledger_path, encoding="utf-8") as fh:
             text = fh.read()
@@ -158,14 +161,14 @@ def check_learning_and_rule(errors: list[str]) -> None:
 
     runbook_path = os.path.join(GOV_DIR, "COLAB_MCP_RUNBOOK.md")
     if not os.path.exists(runbook_path):
-        errors.append("Missing governance/COLAB_MCP_RUNBOOK.md")
+        errors.append("Missing my-ai-journey/governance/COLAB_MCP_RUNBOOK.md")
 
-    nb_gitignore = os.path.join(ROOT, "notebooks", ".gitignore")
+    nb_gitignore = os.path.join(NB_DIR, ".gitignore")
     if not os.path.exists(nb_gitignore):
-        errors.append("Missing notebooks/.gitignore")
+        errors.append("Missing my-ai-journey/notebooks/.gitignore")
     for w in ("wave1", "wave2", "wave3", "wave4"):
-        if not os.path.isdir(os.path.join(ROOT, "notebooks", w)):
-            errors.append(f"Missing notebooks/{w}/ directory")
+        if not os.path.isdir(os.path.join(NB_DIR, w)):
+            errors.append(f"Missing my-ai-journey/notebooks/{w}/ directory")
 
 
 def check_colab_mcp_setup(errors: list[str]) -> tuple[bool, bool]:
@@ -210,7 +213,7 @@ def check_svgs_and_no_raw_mermaid(errors: list[str]) -> int:
         except ET.ParseError as exc:
             errors.append(f"Invalid SVG XML {os.path.relpath(svg, ROOT)}: {exc}")
 
-    for folder in (GOV_DIR, os.path.join(ROOT, "plans")):
+    for folder in (GOV_DIR, PLANS_DIR):
         for md in sorted(glob.glob(os.path.join(folder, "*.md"))):
             with open(md, encoding="utf-8") as fh:
                 if "```mermaid" in fh.read():
@@ -252,7 +255,7 @@ def check_practice_coverage(errors: list[str]) -> tuple[int, int]:
     }
     ms_path = os.path.join(GOV_DIR, "MILESTONES_AND_ASSESSMENTS.md")
     if not os.path.exists(ms_path):
-        errors.append("Missing governance/MILESTONES_AND_ASSESSMENTS.md")
+        errors.append("Missing my-ai-journey/governance/MILESTONES_AND_ASSESSMENTS.md")
         return 0, len(all_drills)
     with open(ms_path, encoding="utf-8") as fh:
         text = fh.read()
@@ -299,7 +302,7 @@ def main() -> int:
     print(f"Referenced repo paths checked: {checked_paths}")
     print(f"Lesson coverage: {mapped_l}/{total_l}")
     print(f"Practice drill coverage: {mapped_d}/{total_d}")
-    print(f"Valid SVG diagrams (0 raw mermaid in governance/plans): {valid_svgs}/3")
+    print(f"Valid SVG diagrams (0 raw mermaid in my-ai-journey/governance + plans): {valid_svgs}/3")
     print(f"Patched tutor skills (.agents/skills/*): {patched_skills}/{total_skills}")
     print(f"Colab-MCP readiness (uvx / mcp_config): {'OK' if uvx_ok else 'MISS'} / {'OK' if mcp_ok else 'MISS'}")
     print(f"Non-Python files in phases/: {non_py}")

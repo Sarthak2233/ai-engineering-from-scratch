@@ -10,7 +10,7 @@
 1. **Zero GPU blockers in Waves 1–2 (~418 h raw):** Complete Math → ML → DL → NLP → Transformers → RL → LLMs → RAG → Protocols/MCP → Agents → Autonomous/Swarms → Safety → Serving using `Local-Tiny`, `Colab-CPU`, `OpenRouter :free` (1,000 RPD w/ $10 credit), and lightweight Colab T4 checks.
 2. **Batched GPU modalities in Wave 3 (~124 h raw):** Vision, Diffusion/Flows, Speech/Audio, and Multimodal AI execute together on **Colab Free T4** (fallback: **Kaggle `T4 x2`**, 30 hr/wk) — avoiding constant quota cooldown thrashing and putting **Multimodal (`S4.3`)** cleanly *after* Vision + Audio + LLMs.
 3. **Fast-track synthesis in Wave 4 (~157–167 h raw):** All **9** build-from-scratch sequences (`20–87`, **~102 h**) + **2** chosen flagship capstones (**~55–65 h**). The other 15 flagships (`Tier C`, ~460–470 h) remain cataloged as `Elective / Backlog`.
-4. **Portable notebooks:** Every notebook saves to `notebooks/{wave1,wave2,wave3,wave4}/` (tracked on GitHub `python-only`, heavy files gitignored; zero Drive lock-in).
+4. **Portable notebooks:** Every notebook saves to `my-ai-journey/notebooks/{wave1,wave2,wave3,wave4}/` (tracked on GitHub `python-only`, heavy files gitignored; zero Drive lock-in).
 5. **Total raw fast-track estimate:** **~707–717 h** *(down from ~1,177 h)* before Diagnostic `D1`–`D6` skip/review acceleration.
 
 ---

@@ -24,7 +24,7 @@
 
 ## Cluster `D1` — Environment, `colab-mcp`, Linux, Git, Docker & Python Internals (`S0.1`)
 
-1. Explain how **`colab-mcp`** bridges your local Fedora machine and a **Google Colab** runtime, why ephemeral cloud runtimes wipe in-memory state on disconnect, and how keeping portable `.ipynb` notebooks in GitHub (`notebooks/`) protects you across runtime restarts and legitimate account/platform switches without locking you to Google Drive.
+1. Explain how **`colab-mcp`** bridges your local Fedora machine and a **Google Colab** runtime, why ephemeral cloud runtimes wipe in-memory state on disconnect, and how keeping portable `.ipynb` notebooks in GitHub (`my-ai-journey/notebooks/`) protects you across runtime restarts and legitimate account/platform switches without locking you to Google Drive.
 2. In Python, explain the difference between a **list comprehension**, a **generator expression**, and how **GIL / `asyncio` / `multiprocessing`** differ for I/O-bound LLM API calls vs CPU-bound tokenization.
 3. Explain why `COPY requirements.txt` comes before `COPY . .` in a Dockerfile, and how container GPU passthrough works on Linux.
 4. Write (no AI help) a tiny Python snippet using stdlib `dataclasses`, type hints, and a context manager that times a block of code and logs exceptions without swallowing them.

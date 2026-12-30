@@ -3,7 +3,7 @@
 > **Last verified:** `2026-12-30` (re-verify free-tier quotas, CCUs & model rosters in `STATE G`).
 >
 > **Strategy:** **Colab-First (`colab-mcp`), Free-Resource-First, API-Assisted, Laptop-Light.**
-> Paid credits (~\$10.00 OpenRouter) and paid Colab CCUs are never required for foundational mastery and are never spent without a pre-run estimate logged in `governance/PROGRESS_LEDGER.md`.
+> Paid credits (~\$10.00 OpenRouter) and paid Colab CCUs are never required for foundational mastery and are never spent without a pre-run estimate logged in `my-ai-journey/governance/PROGRESS_LEDGER.md`.
 
 ---
 
@@ -12,7 +12,7 @@
 | Tier | Description | Where Used |
 |------|-------------|------------|
 | **Category 1a — Instant Local-Tiny** | Pure Python stdlib / NumPy scripts (`<1 s`, `<500 MB RAM`, zero extra downloads) on Fedora. No local PyTorch venv (`0 GiB`!). | `S0.1`, `S1.1`–`S1.4`, tiny `S3.3`/`S5.1a` checks |
-| **Category 1b — Colab-First CPU** | Google Colab CPU runtime via `colab-mcp` + portable git-tracked `notebooks/waveN/*.ipynb` (keeps laptop idle & cool). | `S2.1`, `S3.3`, `S3.5`, `S3.7`, `S4.2`, `S5.2`–`S5.4`, `S6.2` |
+| **Category 1b — Colab-First CPU** | Google Colab CPU runtime via `colab-mcp` + portable git-tracked `my-ai-journey/notebooks/waveN/*.ipynb` (keeps laptop idle & cool). | `S2.1`, `S3.3`, `S3.5`, `S3.7`, `S4.2`, `S5.2`–`S5.4`, `S6.2` |
 | **Category 2 — Free External APIs & Docs** | Free courses/books/docs, **OpenRouter `:free` (1,000 RPD w/ \$10 credit)**, **Google AI Studio free tier**. | Wave 2 LLM/RAG/MCP/agent/safety + Wave 3 multimodal APIs |
 | **Category 3 — Free Cloud GPUs** | **Google Colab Free T4** (primary via `colab-mcp`) → Fallback: **Kaggle `T4 x2` (30 hr/wk)** → Upgrade optional: Pro / AI Pro / Ultra CCUs. | Wave 1 tiny GPT, Wave 2 `S6.1` serving lab, Wave 3 batched modalities, Wave 4 |
 | **Category 4 — Resource-Intensive Experiments** | Multi-GPU, >16–24 GB VRAM, large corpora, or high-concurrency serving clusters. Mandatory 8-field cards + small Colab/sim equivalents below. | Large pretraining, DDP/FSDP/ZeRO, >3B full FT, TensorRT-LLM, video-LM |
@@ -95,7 +95,7 @@ Every heavy experiment defaults to **Colab Free T4** → **Kaggle `T4 x2`** → 
 - **Alternative implementation:** **4-bit QLoRA on 1B–3B/7B models on Colab Free T4 (16 GB)** + pure-PyTorch DPO/GRPO on tiny 10M–50M GPT.
 - **Free route:** Colab Free T4 / Kaggle `T4 x2`. (Optional upgrade: Colab Pro L4 24 GB / A100 40 GB.)
 - **Paid cost estimate:** Unverified — not required.
-- **Smaller Colab experiment:** `practice/lora-forward`, `practice/dpo-loss`, `practice/grpo-advantages` + 1B–3B QLoRA notebook saved to `notebooks/wave1/` or `wave4/`.
+- **Smaller Colab experiment:** `practice/lora-forward`, `practice/dpo-loss`, `practice/grpo-advantages` + 1B–3B QLoRA notebook saved to `my-ai-journey/notebooks/wave1/` or `wave4/`.
 
 ### Card 4.4 — Production Serving Engines (`vLLM`, `SGLang`, `TensorRT-LLM`, `LMCache`) (`S6.1` / `phases/17-infrastructure-and-production/04-vllm-serving-internals`, `06-sglang-radixattention`, `07-tensorrt-llm-blackwell`, `18-vllm-production-stack-lmcache` + `manuals/vllm-101`, `manuals/sglang-101`)
 - **Educational purpose:** PagedAttention, continuous batching, RadixAttention, disaggregated prefill/decode, KV locality, TTFT/TPOT/goodput.
@@ -105,7 +105,7 @@ Every heavy experiment defaults to **Colab Free T4** → **Kaggle `T4 x2`** → 
 - **Alternative implementation:** Offline capture kits inside `manuals/vllm-101` & `manuals/sglang-101` (zero GPU!) + `practice/kv-cache-append`, `practice/speculative-decoding-acceptance`, `practice/lab-sglang-l4-serving`.
 - **Free route:** **Colab Free T4 (16 GB)** for a tiny 1B–3B quantized serving/VRAM/TTFT benchmark (zero local Ollama disk hit!).
 - **Paid cost estimate:** Unverified — optional Colab Pro L4 if you ever want real L4 throughput curves.
-- **Smaller Colab experiment:** Benchmark Q4 vs FP16 TTFT/TPOT/VRAM on a 1B–3B open model inside `notebooks/wave2/s6-1-serving-quant-lab.ipynb` on Colab T4.
+- **Smaller Colab experiment:** Benchmark Q4 vs FP16 TTFT/TPOT/VRAM on a 1B–3B open model inside `my-ai-journey/notebooks/wave2/s6-1-serving-quant-lab.ipynb` on Colab T4.
 
 ### Card 4.5 — Large Diffusion / SDXL / Million-Token Video-Language (`S3.2` / `phases/04-computer-vision/11-stable-diffusion`, `S4.3` / `phases/12-multimodal-ai/17-video-language-temporal-grounding`, `phases/12-multimodal-ai/18-long-video-million-token`, `S7.2` / `phases/19-capstone-projects/12-video-understanding-pipeline`)
 - **Educational purpose:** Latent diffusion conditioning, DiT/rectified flow, dynamic-FPS video tokenization, long-context temporal grounding.
@@ -125,4 +125,4 @@ Every heavy experiment defaults to **Colab Free T4** → **Kaggle `T4 x2`** → 
 - **Alternative implementation:** Run Whisper `tiny`/`base`/`small` + pure-Python spectrogram/VAD/turn-taking labs on **Colab Free T4** + **Google AI Studio free tier** for multimodal audio comparisons.
 - **Free route:** Colab Free T4 / Kaggle `T4 x2` for Whisper `small` LoRA FT on a tiny sample subset.
 - **Paid cost estimate:** Unverified — not required.
-- **Smaller Colab experiment:** Complete `phases/06-speech-and-audio` Python demos in `notebooks/wave3/` with short sample waveforms (do not commit audio files!).
+- **Smaller Colab experiment:** Complete `phases/06-speech-and-audio` Python demos in `my-ai-journey/notebooks/wave3/` with short sample waveforms (do not commit audio files!).

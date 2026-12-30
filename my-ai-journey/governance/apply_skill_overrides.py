@@ -10,7 +10,7 @@ from __future__ import annotations
 import os
 import re
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SKILLS_DIR = os.path.join(ROOT, ".agents", "skills")
 
 MARKER_START = "<!-- GOVERNANCE-OVERLAY:START -->"
@@ -38,11 +38,11 @@ OVERLAY_BLOCK = f"""{MARKER_START}
 > **PERSONAL GOVERNANCE OVERLAY (Takes Precedence Over Generic Instructions Below)**
 >
 > Before executing this skill inside this repository, read
-> `governance/GOVERNANCE.md`, `governance/PROGRESS_LEDGER.md`, and
-> `governance/RESOURCES.md`:
+> `my-ai-journey/governance/GOVERNANCE.md`, `my-ai-journey/governance/PROGRESS_LEDGER.md`, and
+> `my-ai-journey/governance/RESOURCES.md`:
 >
 > 1. **Single source of truth:** Track state, scores, competencies, API spend,
->    and revision queue in `governance/PROGRESS_LEDGER.md` (mirroring summary
+>    and revision queue in `my-ai-journey/governance/PROGRESS_LEDGER.md` (mirroring summary
 >    rows in `LEARNING.md`). Never claim unrecorded progress.
 > 2. **States A–G:** Explicitly operate in one state (`A` Design, `B` Learning,
 >    `C` Practice, `D` Assessment, `E` Revision, `F` Milestone Review,
@@ -51,11 +51,11 @@ OVERLAY_BLOCK = f"""{MARKER_START}
 >    projects. Teach and write code in **Python only** (`python-only` branch).
 > 4. **Colab-First Hybrid AI Resource Strategy (4-Wave Order, Laptop-Light):**
 >    - Follow **Wave 1 (Core Spine)** → **Wave 2 (Free-API Systems, Safety & Serving)** → **Wave 3 (Batched Colab GPU Modalities)** → **Wave 4 (Fast-Track Capstones)**.
->    - **Primary ML/DL/GPU:** **Google Colab Free Tier** via `colab-mcp` (see `governance/COLAB_MCP_RUNBOOK.md`). Save portable, account-agnostic `.ipynb` notebooks under `notebooks/waveN/` (heavy files gitignored; zero Drive lock-in).
+>    - **Primary ML/DL/GPU:** **Google Colab Free Tier** via `colab-mcp` (see `my-ai-journey/governance/COLAB_MCP_RUNBOOK.md`). Save portable, account-agnostic `.ipynb` notebooks under `my-ai-journey/notebooks/waveN/` (heavy files gitignored; zero Drive lock-in).
 >    - **Local Python ONLY** for `<1s` stdlib/NumPy scripts (NO 12 GiB local PyTorch venv; NO default local Ollama pulls).
 >    - **Compliant Fallback Ladder:** Colab Free → Kaggle `T4 x2` (30 hr/wk) → Wave 1–2 CPU/APIs → Local RTX 5070 8 GB (last resort / or Pro/Ultra CCUs). **Never rotate free Google accounts to evade Colab limits.**
 >    - **OpenRouter `:free` / `openrouter/free`** primary API (1,000 RPD w/ ~$10 credit); **Google AI Studio free tier** for Gemini/multimodal.
->    - **Estimate tokens/CCUs & USD cost BEFORE any paid API call or paid CCU burn**; check remaining balance in `governance/PROGRESS_LEDGER.md`.
+>    - **Estimate tokens/CCUs & USD cost BEFORE any paid API call or paid CCU burn**; check remaining balance in `my-ai-journey/governance/PROGRESS_LEDGER.md`.
 > 5. **Teaching & anti-spoiling:** Use the 10-step teaching progression in `STATE B`.
 >    Give progressive hints only in `STATE C` (Independent/Engineering/Research).
 >    In `STATE D`, never reveal answers before the attempt and never inflate scores.

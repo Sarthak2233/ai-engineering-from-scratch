@@ -75,7 +75,7 @@
   <rect class="b-blue" x="46" y="128" width="172" height="84"/>
   <text class="id-b" x="60" y="148">LOCAL AGENT</text>
   <text class="t-main" x="60" y="169">Antigravity + Repo</text>
-  <text class="t-sub" x="60" y="188">governance/ &amp; phases/</text>
+  <text class="t-sub" x="60" y="188">my-ai-journey/ &amp; phases/</text>
   <text class="t-sub" x="60" y="203">136.6 GiB stays clean</text>
 
   <rect class="b-blue" x="266" y="128" width="198" height="84"/>
@@ -99,7 +99,7 @@
   <!-- Persistence Strip inside Primary Lane -->
   <rect class="b-teal" x="500" y="230" width="275" height="46"/>
   <text class="id-t" x="514" y="248">PORTABLE GIT NOTEBOOKS</text>
-  <text class="t-sub" x="514" y="265">notebooks/wave1..4/ (.gitignore heavy)</text>
+  <text class="t-sub" x="514" y="265">my-ai-journey/notebooks/wave1..4/</text>
 
   <rect class="b-grey" x="795" y="230" width="257" height="46"/>
   <text class="id-g" x="809" y="248">OPTIONAL TEMP DRIVE</text>

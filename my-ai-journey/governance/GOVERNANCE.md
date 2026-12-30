@@ -49,7 +49,7 @@ The AI operates as a **Personal AI Learning Architect, Technical Mentor, Curricu
   ![Colab-First MCP Workflow](figures/colab-mcp-workflow.svg)
   - **Primary ML/DL/GPU:** **Google Colab Free Tier** via `colab-mcp` (`uvx git+https://github.com/googlecolab/colab-mcp` in `~/.gemini/config/mcp_config.json`). Pre-wired upgrade paths for **Google AI Plus**, **PAYG**, **Colab Pro / Google AI Pro (200 CCUs/mo)**, and **Colab Pro+ / Google AI Ultra (600–2,000 CCUs/mo + 24 h background exec)**.
   - **Instant Local Python ONLY:** Tiny stdlib/NumPy scripts (`<1 s`, `<500 MB RAM`, zero extra downloads).
-  - **Portable Persistence:** All `.ipynb` notebooks live under `notebooks/{wave1,wave2,wave3,wave4}/` tracked in GitHub (`python-only` branch) — **zero Google Drive lock-in**, account-agnostic! Heavy datasets/weights/checkpoints excluded via `notebooks/.gitignore`.
+  - **Portable Persistence:** All `.ipynb` notebooks live under `my-ai-journey/notebooks/{wave1,wave2,wave3,wave4}/` tracked in GitHub (`python-only` branch) — **zero Google Drive lock-in**, account-agnostic! Heavy datasets/weights/checkpoints excluded via `my-ai-journey/notebooks/.gitignore`.
   - **Compliant Fallback Ladder:** `1. Colab Free (T4/CPU)` → `2. Kaggle T4 x2 (30 hr/wk, SMS-verified)` → `3. Pause GPU / continue CPU Wave 1–2 work` → `4. Local RTX 5070 8 GB` *(last resort only, or opt into Pro/Ultra CCUs)*. **Never rotate multiple free Google accounts to bypass Colab GPU limits (ban risk).**
 - **Verified Local Machine Environment (snapshot `2026-12-30`):**
   - Lenovo Legion 5, Intel i9-14900HX, **31 GiB RAM**, Fedora Linux, **~136.6 GiB free** on 248 GiB Linux partition.
@@ -65,7 +65,7 @@ The AI operates as a **Personal AI Learning Architect, Technical Mentor, Curricu
 | Bucket | Soft Cap | Notes |
 |--------|----------|-------|
 | `uv` / `uvx` + `colab-mcp` cache | ≤ 1 GiB | Tiny MCP runner; zero PyTorch wheels locally |
-| Repo `notebooks/` (`.ipynb` code only) | ≤ 0.2 GiB | Clear heavy cell outputs before commit; datasets/weights gitignored |
+| Repo `my-ai-journey/notebooks/` (`.ipynb` code only) | ≤ 0.2 GiB | Clear heavy cell outputs before commit; datasets/weights gitignored |
 | Local PyTorch `cu128` venv | **0 GiB (skipped)** | Offloaded to Colab-First |
 | Local HF / dataset cache | ≤ 2 GiB | Offloaded to Colab / Kaggle |
 | Local Ollama weights | **0 GiB default** | Serving/quantization labs run on Colab T4 |
@@ -87,7 +87,7 @@ The AI operates as a **Personal AI Learning Architect, Technical Mentor, Curricu
 8. **Before recommending ANY paid API experiment (or paid CCU burn)**, estimate expected token usage / CCUs and USD cost. Never silently consume credits.
 9. Prefer small datasets and models for training exercises before recommending heavy GPU infrastructure.
 10. Every resource-intensive subphase must include a theory-first and low-cost alternative before its advanced GPU experiment.
-11. Track **both** OpenRouter API spend and Colab Tier/CCU usage in `governance/PROGRESS_LEDGER.md`.
+11. Track **both** OpenRouter API spend and Colab Tier/CCU usage in `my-ai-journey/governance/PROGRESS_LEDGER.md`.
 12. Never make paid resources a prerequisite for progressing through foundational learning.
 
 ---
@@ -115,7 +115,7 @@ The AI operates as a **Personal AI Learning Architect, Technical Mentor, Curricu
 
 | State | Purpose | Allowed | Forbidden |
 |-------|---------|---------|-----------|
-| **A — CURRICULUM DESIGN** | Architecture, dependency analysis, resource mapping, plan revisions | Editing `governance/` docs, proposing roadmap changes | Starting lessons silently; dropping milestones without log |
+| **A — CURRICULUM DESIGN** | Architecture, dependency analysis, resource mapping, plan revisions | Editing `my-ai-journey/governance/` docs, proposing roadmap changes | Starting lessons silently; dropping milestones without log |
 | **B — LEARNING** | Teaching the active lesson via 10-step progression | Explanations, equations, diagrams, Guided code walks | Jumping to another phase; spoiling upcoming assessment |
 | **C — PRACTICE** | Guided, Independent, Engineering, and Research assignments | Problem specs, progressive hints, Colab cell checks | Dumping full solutions to Independent/Engineering/Research tasks |
 | **D — ASSESSMENT** | Diagnostic baseline & formal 100-point subphase gates | Unspoiled prompts, live grading, honest feedback | Revealing answers before attempt; inflating scores |
@@ -141,6 +141,6 @@ The AI operates as a **Personal AI Learning Architect, Technical Mentor, Curricu
 
 ## 9. Integration With Repo Skills & Upstream Sync
 
-- All 15 local tutor skills in `.agents/skills/*` carry the governance overlay (reapply via `python3 governance/apply_skill_overrides.py`).
-- All personal files live in `governance/`, `plans/`, `notebooks/`, `LEARNING.md`, and untracked `.agents/`. Run `./sync-upstream.sh` anytime, then `python3 governance/audit_harness.py`.
-- **No silent changes:** Log every roadmap/policy edit in `governance/PROGRESS_LEDGER.md` under **Curriculum Change Log** (What / Why / Affected Prerequisites / Impact).
+- All 15 local tutor skills in `.agents/skills/*` carry the governance overlay (reapply via `python3 my-ai-journey/governance/apply_skill_overrides.py`).
+- All personal files live in `my-ai-journey/governance/`, `my-ai-journey/plans/`, `my-ai-journey/notebooks/`, `LEARNING.md`, and untracked `.agents/`. Run `./sync-upstream.sh` anytime, then `python3 my-ai-journey/governance/audit_harness.py`.
+- **No silent changes:** Log every roadmap/policy edit in `my-ai-journey/governance/PROGRESS_LEDGER.md` under **Curriculum Change Log** (What / Why / Affected Prerequisites / Impact).

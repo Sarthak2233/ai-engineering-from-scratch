@@ -1,10 +1,10 @@
 # Personal AI Learning Progress Ledger (Single Source of Truth)
 
-> Managed strictly under `governance/GOVERNANCE.md`, `governance/COLAB_MCP_RUNBOOK.md`, and `.agents/rules/learning-governance.md`.
+> Managed strictly under `my-ai-journey/governance/GOVERNANCE.md`, `my-ai-journey/governance/COLAB_MCP_RUNBOOK.md`, and `.agents/rules/learning-governance.md`.
 > `LEARNING.md` mirrors high-level status for `.agents/skills/learn`.
 > **Never inflate scores or competency levels.** Never claim unrecorded progress.
 > **Blank-slate policy:** No existing personal/work projects are referenced.
-> **Colab-First policy:** All ML/DL/GPU work runs on Colab via `colab-mcp` (portable notebooks under `notebooks/waveN/`, zero Drive lock-in; heavy files gitignored).
+> **Colab-First policy:** All ML/DL/GPU work runs on Colab via `colab-mcp` (portable notebooks under `my-ai-journey/notebooks/waveN/`, zero Drive lock-in; heavy files gitignored).
 
 ---
 
@@ -13,7 +13,7 @@
 - **Active State:** `STATE D — ASSESSMENT` *(ready to run Step 1 Diagnostic Baseline `D1`–`D6`)*
 - **Current Wave:** `W1` (Pre-Entry Diagnostic)
 - **Current Subphase:** Diagnostic Baseline (`D1`–`D6`)
-- **Current Module:** `governance/DIAGNOSTIC_BASELINE.md` — Cluster `D1`
+- **Current Module:** `my-ai-journey/governance/DIAGNOSTIC_BASELINE.md` — Cluster `D1`
 - **Pace Mode:** As fast as possible *(diagnostic-accelerated, zero fluff)*
 - **Last Updated:** `2026-12-30`
 - **Next Expected Activity:** Reload MCP Servers (if not done yet) to activate `colab-mcp`, run safe connection check, and complete Diagnostic Cluster `D1`.
@@ -84,12 +84,12 @@ Allowed Status: `Diagnostic Pending` · `Do` · `Review` · `Skip (Diagnostic)` 
 - **Monthly CCU Allotment:** `0` *(upgrade options: AI Plus ~50 · PAYG $9.99/100 · Pro/AI Pro 200 · Pro+/AI Ultra 600–2,000; unused monthly CCUs expire in **90 days**)*
 - **CCUs Used to Date:** `0`
 - **CCUs Remaining:** `0`
-- **Notebook Root (Portable, Account-Agnostic):** `notebooks/{wave1,wave2,wave3,wave4}/` (GitHub `python-only`; heavy files gitignored)
+- **Notebook Root (Portable, Account-Agnostic):** `my-ai-journey/notebooks/{wave1,wave2,wave3,wave4}/` (GitHub `python-only`; heavy files gitignored)
 - **Anti-Abuse Policy:** Never rotate multiple free Google accounts to evade Colab limits. Fallback → **Kaggle `T4 x2` (30 hr/wk)** → **Wave 1–2 CPU/API** → **Local RTX 5070 (last resort)**.
 
 | Date | Wave / Subphase | Platform / Runtime | Notebook Path | Est. CCUs | Actual CCUs | Remaining CCUs | Notes |
 |------|-----------------|--------------------|---------------|-----------|-------------|----------------|-------|
-| 2026-12-30 | Init | Colab Free (`colab-mcp`) | `notebooks/TEMPLATE.ipynb` | 0 | 0 | 0 | Configured `uv 0.14.0` + `colab-mcp` |
+| 2026-12-30 | Init | Colab Free (`colab-mcp`) | `my-ai-journey/notebooks/TEMPLATE.ipynb` | 0 | 0 | 0 | Configured `uv 0.14.0` + `colab-mcp` |
 
 ---
 
@@ -149,4 +149,4 @@ Allowed Status: `Diagnostic Pending` · `Do` · `Review` · `Skip (Diagnostic)` 
 | Date | (1) What Changed | (2) Why | (3) Affected Prerequisites | (4) Milestone Impact |
 |------|------------------|---------|----------------------------|----------------------|
 | 2026-12-24 | Initialized 7-stage / 25-subphase governance harness on `python-only` branch; Phase 19 split into Tier A (`20–87`, ~102 h) + Tier B (2 flagships, ~55–65 h) + Tier C (15 backlog) | Fast-track multidisciplinary breadth ("as fast as possible"), blank-slate rule, Hybrid Resource Strategy ($10 OpenRouter), consolidated ledger | None (initial baseline) | Drops raw estimate from ~1,177 h to ~707–717 h before diagnostic skip/review acceleration |
-| 2026-12-30 | Switched to **Colab-First (`colab-mcp` + `uv 0.14.0`)**, skipped 12 GiB local PyTorch `cu128` venv, created portable GitHub-tracked `notebooks/{wave1..wave4}/` (heavy files gitignored; zero Drive lock-in), reordered Phases 00–18 into **Resource-Aware 4-Wave Sequence**, added Colab Tier/CCU Tracker & compliant fallback ladder | Keep Fedora laptop free/cool for other work, avoid local disk bloat, support portable account-agnostic notebooks across legitimate accounts/platforms, eliminate GPU blockers across Waves 1–2, batch GPU modalities cleanly in Wave 3 | `S0.1` drops local `cu128` venv; `S4.3` Multimodal now follows batched Wave 3 modalities (`S3.1`, `S3.2`, `S3.6`, `S3.4`) | Raw fast-track hours unchanged (~707–717 h); saves ~12 GiB local disk; Waves 1–2 (~418 h) need zero heavy GPU |
+| 2026-12-30 | Switched to **Colab-First (`colab-mcp` + `uv 0.14.0`)**, skipped 12 GiB local PyTorch `cu128` venv, created portable GitHub-tracked `my-ai-journey/notebooks/{wave1..wave4}/` (heavy files gitignored; zero Drive lock-in), reordered Phases 00–18 into **Resource-Aware 4-Wave Sequence**, added Colab Tier/CCU Tracker & compliant fallback ladder | Keep Fedora laptop free/cool for other work, avoid local disk bloat, support portable account-agnostic notebooks across legitimate accounts/platforms, eliminate GPU blockers across Waves 1–2, batch GPU modalities cleanly in Wave 3 | `S0.1` drops local `cu128` venv; `S4.3` Multimodal now follows batched Wave 3 modalities (`S3.1`, `S3.2`, `S3.6`, `S3.4`) | Raw fast-track hours unchanged (~707–717 h); saves ~12 GiB local disk; Waves 1–2 (~418 h) need zero heavy GPU |

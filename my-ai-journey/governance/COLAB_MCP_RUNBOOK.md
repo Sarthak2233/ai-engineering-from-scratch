@@ -32,22 +32,22 @@
 
 1. **Attach browser tab (Turn 1):** Ask the agent to call `open_colab_browser_connection`. A Google Colab tab opens in your browser with the active signed-in Google account and establishes a WebSocket bridge.
 2. **Dynamic tool refresh note (`notifications/tools/list_changed`):** `colab-mcp` reveals notebook-editing tools (`add_code_cell`, execute cell, etc.) *after* the browser handshake. If your MCP host does not display the newly added tools mid-turn, send one short follow-up message (e.g., *"Connected — run the check cell"*) so the updated tool list loads on the next turn.
-3. **Bootstrap cell:** Start every notebook from [notebooks/TEMPLATE.ipynb](../notebooks/TEMPLATE.ipynb) — it detects `colab` vs `kaggle` vs `local`, prints Python/PyTorch/GPU/VRAM, and never hardcodes a Google account or mandatory Drive path.
+3. **Bootstrap cell:** Start every notebook from [my-ai-journey/notebooks/TEMPLATE.ipynb](../notebooks/TEMPLATE.ipynb) — it detects `colab` vs `kaggle` vs `local`, prints Python/PyTorch/GPU/VRAM, and never hardcodes a Google account or mandatory Drive path.
 4. **Inject repo lesson code cleanly:** Push only the single active lesson's Python code into cells via `add_code_cell` (do **not** clone large external datasets or caches to your laptop!).
 5. **Disconnect when done:** Explicitly **Disconnect and delete runtime** inside Colab when stepping away so you never burn Free cooldowns or paid CCUs while idle.
 
 ---
 
-## 3. Portable Repo Notebooks (`notebooks/`) — Zero Drive Lock-In
+## 3. Portable Repo Notebooks (`my-ai-journey/notebooks/`) — Zero Drive Lock-In
 
 - **Structure (tracked in GitHub on `python-only`):**
-  - `notebooks/wave1/` — Core Spine (`S0.1`–`S4.1`)
-  - `notebooks/wave2/` — Free-API Systems, Safety & Serving (`S4.2`, `S5.1a`–`S5.4`, `S6.2`, `S6.1`)
-  - `notebooks/wave3/` — Batched GPU Modalities & Multimodal (`S3.1`–`S3.2`, `S3.6`, `S3.4`, `S4.3`)
-  - `notebooks/wave4/` — Fast-Track Capstones (`S7.1`–`S7.2`)
+  - `my-ai-journey/notebooks/wave1/` — Core Spine (`S0.1`–`S4.1`)
+  - `my-ai-journey/notebooks/wave2/` — Free-API Systems, Safety & Serving (`S4.2`, `S5.1a`–`S5.4`, `S6.2`, `S6.1`)
+  - `my-ai-journey/notebooks/wave3/` — Batched GPU Modalities & Multimodal (`S3.1`–`S3.2`, `S3.6`, `S3.4`, `S4.3`)
+  - `my-ai-journey/notebooks/wave4/` — Fast-Track Capstones (`S7.1`–`S7.2`)
 - **Naming:** `<subphase>-<short-slug>.ipynb` (e.g. `wave1/s2-1-pytorch-autograd-lab.ipynb`).
 - **Open any repo notebook directly in Colab:** `File → Open notebook → GitHub → Sarthak2233/ai-engineering-from-scratch` (branch `python-only`).
-- **Git hygiene:** `notebooks/.gitignore` excludes `checkpoints/`, `datasets/`, `*.pt`, `*.safetensors`, `*.bin`, `*.ckpt`, `*.parquet`, `*.zip`, `*.mp3`, `*.mp4`, etc. Always **clear heavy cell outputs** (`Edit → Clear all outputs`) before committing `.ipynb` files to GitHub.
+- **Git hygiene:** `my-ai-journey/notebooks/.gitignore` excludes `checkpoints/`, `datasets/`, `*.pt`, `*.safetensors`, `*.bin`, `*.ckpt`, `*.parquet`, `*.zip`, `*.mp3`, `*.mp4`, etc. Always **clear heavy cell outputs** (`Edit → Clear all outputs`) before committing `.ipynb` files to GitHub.
 - **Temporary mid-run checkpoints:** For long training runs (>30 min), optionally uncomment the Drive mount block in `TEMPLATE.ipynb` strictly for temporary resumable checkpoints, then delete large checkpoints once complete.
 
 ---
@@ -89,4 +89,4 @@
 | `colab-mcp` missing from MCP Servers | Antigravity hasn't reloaded `~/.gemini/config/mcp_config.json` | Refresh/reload MCP Servers in `Additional Options (...) > MCP Servers`. |
 | Colab Free says "Cannot connect to GPU" | Regional peak capacity or cooldown | Switch to **Kaggle `T4 x2`**, run CPU/API Wave 1–2 lessons, or check Pro/Ultra CCU balance. |
 | Different Google account needed (e.g., paid sub) | Wrong browser profile signed in | Sign into the intended account in the browser tab and reconnect `open_colab_browser_connection`. |
-| Lost runtime variables after idle | Ephemeral VM recycled | Re-run from `notebooks/waveN/<file>.ipynb` (and keep long-run checkpoints on optional Drive). |
+| Lost runtime variables after idle | Ephemeral VM recycled | Re-run from `my-ai-journey/notebooks/waveN/<file>.ipynb` (and keep long-run checkpoints on optional Drive). |
