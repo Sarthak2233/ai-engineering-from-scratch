@@ -1,31 +1,13 @@
-# My Learning Progress (Python-Only)
+# My Learning Progress *(Consolidated)*
 
-Personal tracker kept separate from `ROADMAP.md` so syncing with `upstream/main` never causes merge conflicts.
+Progress tracking has been consolidated into a single source of truth so nothing drifts:
 
-**Legend:** ✅ Complete · 🚧 In Progress · ⬚ Not Started
+- **Detailed ledger (states, 100-pt assessments, competencies, API spend, disk hygiene, spaced revision):** [governance/PROGRESS_LEDGER.md](governance/PROGRESS_LEDGER.md)
+- **Skill-compatible study plan index (used by `.agents/skills/learn`):** [LEARNING.md](LEARNING.md)
+- **Master rules & Hybrid Resource Strategy:** [governance/GOVERNANCE.md](governance/GOVERNANCE.md)
 
-## Phase 0: Setup & Tooling
-
-| # | Lesson | Status |
-|---|--------|--------|
-| 01 | Dev Environment | ✅ |
-| 02 | Git & Collaboration | ✅ |
-| 03 | GPU Setup & Cloud | 🚧 |
-| 04 | APIs & Keys | ⬚ |
-| 05 | Jupyter Notebooks | ⬚ |
-| 06 | Python Environments | ⬚ |
-| 07 | Docker for AI | ⬚ |
-| 08 | Editor Setup | ⬚ |
-| 09 | Data Management | ⬚ |
-| 10 | Terminal & Shell | ⬚ |
-| 11 | Linux for AI | ⬚ |
-| 12 | Debugging & Profiling | ⬚ |
-| 13 | Python for AI Engineering *(new in upstream!)* | ⬚ |
-
-## Syncing Upstream Updates
-
-Run from the repo root anytime you want new lessons while staying Python-only:
+Sync upstream updates anytime with:
 
 ```bash
-./sync-upstream.sh
+./sync-upstream.sh && python3 governance/audit_harness.py
 ```
